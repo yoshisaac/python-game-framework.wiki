@@ -39,3 +39,8 @@ is_key_down(key:str)
 ```
 <p>&emsp;&emsp;&emsp;Returns <code>bool</code></p>
 <br>
+
+### Create line object
+```python
+create_line(x1:int, y1:int, x2:int, y2:int, color:int=[0,0,0], width:int=2, style:str="solid")
+```
